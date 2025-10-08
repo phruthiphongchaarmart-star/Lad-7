@@ -38,7 +38,7 @@ class _EditCourseScreenState extends State<EditCourseScreen> {
     try {
       final response = await http.put(
         Uri.parse(
-            "http://10.96.16.244/Suwatchai/api/course.php?course_code=${widget.course.courseCode}"),
+            "http://192.168.1.49/%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%84%E0%B8%97%E0%B9%8D%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99,%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2,%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2/api/courses.php?course_code=${widget.course.courseCode}"),
         headers: {"Content-Type": "application/json"},
         body: jsonEncode({
           "course_name": _nameController.text.trim(),
@@ -83,7 +83,7 @@ class _EditCourseScreenState extends State<EditCourseScreen> {
     setState(() => _isLoading = true);
     try {
       final response = await http.delete(Uri.parse(
-          "http://10.96.16.244/Suwatchai/api/course.php?course_code=${widget.course.courseCode}"));
+          "http://192.168.1.49/%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B8%84%E0%B8%97%E0%B9%8D%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99,%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2,%E0%B8%84%E0%B8%B0%E0%B9%81%E0%B8%99%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2/api/courses.php?course_code=${widget.course.courseCode}"));
       if (response.statusCode == 200) {
         Navigator.pop(context, true);
         ScaffoldMessenger.of(context).showSnackBar(
